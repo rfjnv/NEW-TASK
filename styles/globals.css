@@ -1,0 +1,31 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+body {
+  @apply bg-white text-ink-900 antialiased;
+}
+
+.container-base {
+  @apply mx-auto w-full max-w-6xl px-5;
+}
+
+.section-padding {
+  @apply py-14 md:py-20;
+}
+
+.card {
+  @apply rounded-2xl border border-ink-100 bg-white shadow-sm;
+}
+
+.button-primary {
+  @apply inline-flex items-center justify-center rounded-full bg-ink-800 px-6 py-3 text-sm font-semibold text-white transition hover:bg-ink-700;
+}
+
+.button-secondary {
+  @apply inline-flex items-center justify-center rounded-full border border-ink-200 px-6 py-3 text-sm font-semibold text-ink-800 transition hover:border-ink-400;
+}
