@@ -1,0 +1,72 @@
+[
+  {
+    "id": "film-matte-27",
+    "category": "lamination-films",
+    "name": "Матовая плёнка 27 мкм",
+    "typePrint": "офсет",
+    "thickness": 27,
+    "width": 1050,
+    "length": 3000,
+    "coating": "матовая"
+  },
+  {
+    "id": "film-gloss-25",
+    "category": "lamination-films",
+    "name": "Глянцевая плёнка 25 мкм",
+    "typePrint": "цифровая",
+    "thickness": 25,
+    "width": 960,
+    "length": 3000,
+    "coating": "глянцевая"
+  },
+  {
+    "id": "film-soft-30",
+    "category": "lamination-films",
+    "name": "Soft-touch плёнка 30 мкм",
+    "typePrint": "офсет",
+    "thickness": 30,
+    "width": 1050,
+    "length": 2000,
+    "coating": "soft-touch"
+  },
+  {
+    "id": "self-adhesive-paper",
+    "category": "self-adhesive",
+    "name": "Бумажный самоклеящийся материал",
+    "typePrint": "офсет",
+    "thickness": 80,
+    "width": 1020,
+    "length": 2000,
+    "coating": "матовая"
+  },
+  {
+    "id": "self-adhesive-film",
+    "category": "self-adhesive",
+    "name": "Плёночный самоклеящийся материал",
+    "typePrint": "цифровая",
+    "thickness": 60,
+    "width": 1000,
+    "length": 1500,
+    "coating": "глянцевая"
+  },
+  {
+    "id": "ink-uv-basic",
+    "category": "inks-uv",
+    "name": "UV-состав для стойкой печати",
+    "typePrint": "офсет",
+    "thickness": 0,
+    "width": 0,
+    "length": 0,
+    "coating": "спец"
+  },
+  {
+    "id": "ink-digital",
+    "category": "inks-uv",
+    "name": "Краска для цифровой печати",
+    "typePrint": "цифровая",
+    "thickness": 0,
+    "width": 0,
+    "length": 0,
+    "coating": "спец"
+  }
+]
